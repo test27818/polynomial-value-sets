@@ -25,7 +25,7 @@ def wreath(d):
 def enumerate_groups(d):
     A = [bytes((a*x+c) % 12 for x in range(12))
          for a in (1, 5, 7, 11) for c in range(12)]
-    # xA is one state. Count actual elements with fixed points, since
+    # Each left coset xA is one state. Count actual elements with fixed points, since
     # having a fixed point need not be constant even within one state.
     index, reps, fixed = {}, [], []
     for x in wreath(d):
