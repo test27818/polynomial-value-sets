@@ -10,7 +10,7 @@ For a monic polynomial $`P\in\mathbb Z[X]`$, let $`f(P,p)=\#P(\mathbb F_p)`$. Wh
 
 for at least one such polynomial? The same bound must work at every prime. Finitely many exceptional primes can be absorbed into the constant.
 
-**The classification remains open.** The [eight examples](README.md) include the constant polynomial 1. The original lecture treats degrees below 60 and several infinite families. Subject to the structural inputs in [V5-005](manuscripts/V5-aux.txt#L161-L220) and [V5-006](manuscripts/V5-aux.txt#L223-L263), no new pair occurs through degree 24,000 inclusive. The sieve itself leaves two profiles in degree 22,800. Both require a terminal pure fifth power and $`24\alpha=4`$, whereas the bound for that terminal factor gives $`24\alpha\le3`$.
+**The classification remains open.** The [eight examples](README.md) include the constant polynomial 1. The original lecture treats degrees below 60 and several infinite families. Subject to the structural inputs in [V5-005](manuscripts/V5-aux.txt#L161-L220) and [V5-006](manuscripts/V5-aux.txt#L223-L263), no new pair occurs through degree 24,000 inclusive. The [full sieve run](checks/results/sieve-24000.txt) leaves two profiles in degree 22,800. Both require a terminal pure fifth power and $`24\alpha=4`$, whereas the bound for that terminal factor gives $`24\alpha\le3`$.
 
 For a possible new pair, the research manuscripts narrow the proportions to $`1/24,1/12,1/8`$. None of the three is claimed to occur. The reductions at [V2-048](manuscripts/V2-ratios.txt#L742-L813) and [V2-054](manuscripts/V2-ratios.txt#L1157-L1305) do not use the transcendence hypothesis of the separate degree-bound argument.
 

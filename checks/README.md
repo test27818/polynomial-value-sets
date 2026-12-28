@@ -34,6 +34,8 @@ python -B verify.py --windows
 python -B checks/original/V5-005-check.py 24000
 ```
 
+[本次完整输出](results/sieve-24000.txt)复现了原稿的两行记录。原讲义的[旧版程序](original/check.py)也已[复跑](results/original.txt)，九条初筛记录与三个中间群计数均与原记录一致。
+
 按 [V5-005](../manuscripts/V5-aux.txt#L161-L220) 的输入，计算先使用结构引理限制分解模板，再检查可行的极小重数。[V5-006](../manuscripts/V5-aux.txt#L223-L263) 第五节给出的预期结果是 603 个模板，2,724 个排列，只余两个模板。二者都在 $`n=22800`$，且共享
 
 ```math

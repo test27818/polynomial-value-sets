@@ -51,6 +51,8 @@
 python -B verify.py
 ```
 
+[24,000 次筛选的实际输出](checks/results/sieve-24000.txt)末行是 `UNRESOLVED`。程序留下的两个 22,800 次模板都要求 $`24\alpha=4`$，而末纯五次界要求 $`24\alpha\le 3`$。详见[两行的手算排除](checks/README.md)。
+
 [复算说明](checks/README.md)列出完整筛选、NumPy 窗口计算、预期输出与各自不能证明的部分。脚本既有原项目程序，也有为这个版本独立重写的检查。
 
 ## 材料与审读范围
