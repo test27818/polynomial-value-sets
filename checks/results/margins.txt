@@ -1,0 +1,5 @@
+V4-084 local max 29 524319
+V4-084 6500 M,N,scaled margin 3 40 107369332
+V4-084 6466 M,N,scaled margin 1 39 10701746
+V0-065 net margin in units of 1e-12 1821844
+PASS: terminal inequalities only

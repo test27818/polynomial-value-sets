@@ -1,0 +1,4 @@
+block size 2 groups and eligible proportions (12, ['1/4'])
+block size 3 groups and eligible proportions (14, ['1/4', '5/12'])
+block size 4 groups and eligible proportions (11, ['1/4', '5/12'])
+PASS: degree 12 intermediate groups

@@ -1,0 +1,2 @@
+n=22800, beta = 2533/7600 t = 4 V5-006 cap = 492/125
+PASS: both reported templates have t above the cap
